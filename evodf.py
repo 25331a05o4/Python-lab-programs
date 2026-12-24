@@ -3,3 +3,4 @@ for i in range(1,10):
     print("Even numbers:",i)
   else:
     print("Odd numbers:",i)
+ print("Thank you")

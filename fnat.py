@@ -1,2 +1,2 @@
-for naturalNum in range(1,51):
+for naturalNum in range(1,11):
   print(naturalNum)
